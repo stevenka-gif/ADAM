@@ -1,0 +1,25 @@
+
+             usubjid  paramcd     avalc  ablfl  ady  crit1fl  crit2fl  crit7fl  crit9fl  crit11fl
+--------------------  -------  --------  -----  ---  -------  -------  -------  -------  --------
+0933IC00003-001-0001  LM86     Positive  Y        1  Y                 Y        Y
+0933IC00003-001-0001  LM86     Positive  N       29           Y        Y
+0933IC00003-001-0001  LM86     Negative  N       57
+0933IC00003-001-0002  LM86     Negative  Y        1
+0933IC00003-001-0002  LM86     Positive  N       29           Y        Y
+0933IC00003-001-0003  LM86     Negative  Y        1
+0933IC00003-001-0003  LM86     Negative  N       29
+0933IC00003-002-0004  LN72     Positive  N       29                                      Y
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+crit7fl    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                   5     62.50            5        62.50
+Y                  3     37.50            8       100.00
+
+                                     Cumulative    Cumulative
+crit9fl    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+                   7     87.50            7        87.50
+Y                  1     12.50            8       100.00

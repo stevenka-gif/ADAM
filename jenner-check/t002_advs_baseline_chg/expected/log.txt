@@ -1,0 +1,76 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA vs
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote vs (8 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adsl_mock
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote adsl_mock (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA vs_1
+
+
+NOTE: Read 8 rows from vs.
+NOTE: Wrote vs_1 (8 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=vs_1
+
+NOTE: Read 8 rows from vs_1.
+NOTE: Wrote vs_1 (8 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=adsl_mock
+
+NOTE: Read 3 rows from adsl_mock.
+NOTE: Wrote adsl_mock (3 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA vs_1s
+
+NOTE: Stream 1 processed 8 rows, max BY-group size: 4 (O(1) memory verified)
+NOTE: Stream 2 processed 3 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote vs_1s (8 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=vs_1s
+
+NOTE: Read 8 rows from vs_1s.
+NOTE: Wrote vsb_1 (4 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=vs_1s
+
+NOTE: Read 8 rows from vs_1s.
+NOTE: Wrote vs_4 (8 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA vs_5
+
+NOTE: Stream 1 processed 8 rows, max BY-group size: 2 (O(1) memory verified)
+NOTE: Stream 2 processed 4 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote vs_5 (8 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA vs_6
+
+
+NOTE: Read 8 rows from vs_5.
+NOTE: Wrote vs_6 (8 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=vs_6
+
+NOTE: PROC PRINT completed: 8 observations printed, 7 variables

@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA adlb
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote adlb (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adada1
+
+
+NOTE: Read 8 rows from adlb.
+NOTE: Wrote adada1 (8 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=adada1
+
+NOTE: PROC PRINT completed: 8 observations printed, 10 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
