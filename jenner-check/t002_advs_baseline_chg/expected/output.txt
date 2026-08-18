@@ -1,0 +1,12 @@
+
+             usubjid  paramcd      visit  aval  base  chg  ablfl
+--------------------  -------  ---------  ----  ----  ---  -----
+0933IC00003-001-0001  DIABP    Screening    82    82    0  Y
+0933IC00003-001-0001  DIABP    Cycle1D1     85    82    3  N
+0933IC00003-001-0001  SYSBP    Screening   128   128    0  Y
+0933IC00003-001-0001  SYSBP    Cycle1D1    132   128    4  N
+0933IC00003-001-0002  SYSBP    Screening   118   118    0  Y
+0933IC00003-001-0002  SYSBP    Cycle1D1    115   118   -3  N
+0933IC00003-001-0003  SYSBP    Screening   140   140    0  Y
+0933IC00003-001-0003  SYSBP    Cycle1D1    150   140   10  N
+

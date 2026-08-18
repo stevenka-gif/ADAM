@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_advs_baseline_chg",
+  "source_file": "advs.sas",
+  "source_blob_sha": "3b23332cc62f5f58b7619d8ddddfd645f046c591",
+  "source_commit": "275d9e6fd4de7b8ce5ef5505f7013b5af4caa1de",
+  "notes": "The vs_1/vs_1s/vsb_1/vs_4/vs_5/vs_6 data-step chain from advs.sas (subset to performed tests, merge baseline back onto the main record, compute CHG = AVAL - BASE) copied unmodified. %combinesdtm(vs) and the adam.adsl merge were replaced with small inline mocks of the sdtm.vs and adsl shapes the script reads (vstestcd/vsorresu/vsstresn/vsblfl; usubjid/trtsdt) since neither the macro nor the source libraries exist in this repo."
+}

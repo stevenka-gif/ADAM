@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_qc_adada_criteria",
+  "source_file": "qc_adada.sas",
+  "source_blob_sha": "d72257b4d238fb723e4c56f6c2344fb338a9c839",
+  "source_commit": "275d9e6fd4de7b8ce5ef5505f7013b5af4caa1de",
+  "notes": "The ADA (anti-drug antibody) criteria 1/2/3/4/7/8/9/10/11 derivation from qc_adada.sas's adada1 data step copied unmodified. `set adam1.adlb(...)` (a hardcoded P:\\ path SAS-Studio libname) was replaced with a small inline mock of the ADLB shape it reads (usubjid/paramcd/avalc/ablfl/ady). Two author-side leftovers were fixed rather than reproduced: a stray line of uncommented English prose at line 116 of the original file (invalid SAS even under real SAS, clearly a note the author forgot to prefix with '*'), and the trailing `proc compare base=adada4 compare=xx` whose `xx` dataset is never created anywhere in the program. Also dropped an unused `drop=aseq` left over from a later %create_seq step not included in this slice. Added a PROC PRINT and PROC FREQ to surface the derived criteria flags."
+}

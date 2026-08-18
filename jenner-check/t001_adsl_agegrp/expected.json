@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T12:40:00Z",
+  "_captured_run_id": "r_a7088436abc041ba80716b489462fad0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote dm (8 rows, 9 columns).",
+    "NOTE: Wrote adsl1 (8 rows, 24 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 10 variables",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

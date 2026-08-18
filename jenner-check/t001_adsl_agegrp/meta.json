@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_adsl_agegrp",
+  "source_file": "adsl.sas",
+  "source_blob_sha": "2e8337a036dedb1be22a2ab759eb432884723b25",
+  "source_commit": "275d9e6fd4de7b8ce5ef5505f7013b5af4caa1de",
+  "notes": "The adsl1 data step from adsl.sas (treatment-arm mapping, enrollment/safety flags, age-group derivation) copied unmodified. %combinesdtm(dm) was replaced with a small inline datalines mock of the sdtm.dm shape (usubjid/arm/actarm/age/rficdtc/rfstdtc/rfxendtc) since the macro and its source SDTM library are not present in this repo. Added a PROC PRINT and PROC FREQ to surface the derived variables."
+}
